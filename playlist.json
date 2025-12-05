@@ -1,0 +1,191 @@
+[
+  {
+    "type": "image",
+    "src": "assets/images/ID-BX-0725-sv11s.webp",
+    "region": "ID",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BX-0525-sv10s.webp",
+    "region": "ID",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BX-0425-sv09s.webp",
+    "region": "ID",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BX-0125-sv08a.webp",
+    "region": "ID",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-CE-1125-ma2_SK.webp",
+    "region": "ID",
+    "category": "CE",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-CE-0925-ma1_SK.webp",
+    "region": "ID",
+    "category": "CE",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-P2S-1125-p2s_ma2.webp",
+    "region": "ID",
+    "category": "P2S",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-P2S-0925-p2s_ma1.webp",
+    "region": "ID",
+    "category": "P2S",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-P2S-0125-p2s_mx.webp",
+    "region": "ID",
+    "category": "P2S",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0625-ma1+sv09s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0525-ma1+sv10s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0425-sv11s+sv09s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0325-sv11s+sv10s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0225-sv08a+sv09s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/ID-BB-0125-sv08a+sv10s.webp",
+    "region": "ID",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-BX-0825-m1L.webp",
+    "region": "JP",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-BX-0825-m1S.webp",
+    "region": "JP",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-BX-0525-sv11b.webp",
+    "region": "JP",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-BX-0525-sv11w.webp",
+    "region": "JP",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-P2S-p2s_JPN.webp",
+    "region": "JP",
+    "category": "P2S",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/JP-BB-0825-m1bundle.webp",
+    "region": "JP",
+    "category": "BB",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/EN-BX-0725-BLK_etb.webp",
+    "region": "EN",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/EN-BX-0425-JTG_bb.webp",
+    "region": "EN",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/EN-BX-0125-PRE_etb.webp",
+    "region": "EN",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/OT-BX-0825-GTCG_GD1.webp",
+    "region": "OT",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "image",
+    "src": "assets/images/OT-BX-0825-LOR_9.webp",
+    "region": "OT",
+    "category": "BX",
+    "active": true
+  },
+  {
+    "type": "video",
+    "src": "assets/video/logoAnim.webm",
+    "region": "ALL",
+    "category": "UNKNOWN",
+    "active": true
+  }
+]
